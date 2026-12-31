@@ -134,3 +134,5 @@ cd honeypot && go test ./... && go vet ./...
 - Captured passwords are discarded and never returned by event APIs.
 - PostgreSQL, Redis, the backend, and the frontend are private Compose services.
 - Use unique secrets, rotate credentials, and restrict host firewall access.
+
+© 2026 Devandra El Syadam. All rights reserved.
